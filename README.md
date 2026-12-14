@@ -44,11 +44,19 @@
 > [!IMPORTANT]
 > **2.4.4 is not published yet.** Until it is, the download links give 2.4.3, which does not have the changes this page describes for 2.4.4.
 
-**Try Sysvia free for 7 days on two computers, with no card, now on Windows too.** Sign up with your email and use every core feature. The 7 days start when your second computer signs in, or when your two computers first connect if that is sooner, and the top bar counts them down. During the trial computers connect directly; the relay comes with a license. When the trial ends nothing is deleted. If you already have a license, nothing changes for you. The 2.4.3 Windows installer was published without the trial; 2.4.4 includes it.
+<p align="center">
+<img src="media/release-2.4.4-banner.jpg" alt="Sysvia 2.4.4: your computers, your account. The original Sysvia desk-photo cover." width="100%">
+</p>
 
-**Your computers now connect only within your own account.** Keyboard and mouse, clipboard, files and screens all need both computers signed in to the same account. Two accounts on one computer each keep their own computers and screen arrangement.
+**Your computers now connect only within your own account.** Keyboard and mouse, clipboard, files and screens all need both computers signed in to the same account. Two accounts on one computer each keep their own computers and screen arrangement. A computer on another account stays paused until it signs in to yours. Removing a computer from your account disconnects it until someone signs in on it again, and reinstalling no longer counts it twice toward your license limit.
 
-**Update every computer to 2.4.4.** A computer on an older version is not recognised, so 2.4.4 does not connect to it.
+**Update every computer to 2.4.4 when it is released.** A computer on an older version is not recognised, so 2.4.4 does not connect to it. After installing, quit Sysvia fully on every computer and open it again.
+
+<img src="media/release-2.4.4-account-computers.svg" alt="Illustrated connection rule: two computers on your account connect, while another account's computer stays paused. Update all computers to 2.4.4." width="100%">
+
+**Try Sysvia free for 7 days on two computers, with no card, now on Windows too.** Sign up with your email and use every core feature. The 7 days start when your second computer signs in, or when your two computers first connect if that is sooner, and the top bar counts them down. During the trial computers connect directly; the relay comes with a license. When the trial ends nothing is deleted. An existing lifetime license stays yours; the trial does not change it. The 2.4.3 Windows installer was published without the trial; 2.4.4 includes it.
+
+<img src="media/release-2.4.4-windows-trial.svg" alt="The Windows trial in 2.4.4: seven days on two computers with no card, with the original app countdown showing sample day and hour states." width="100%">
 
 **Also fixed:**
 
@@ -179,7 +187,7 @@ Choose which folders to share, then set up a desk if you also want one keyboard 
 
 ### Connect from anywhere
 
-To reach computers on different networks, sign in to the same account and open **Settings, General, Connect from anywhere** on both computers. Turn on **Use my Sysvia account to introduce my computers** and keep Sysvia running on both. They try a direct connection first and can use Sysvia's relay when needed. Relay availability and usage limits depend on your account; see [getsysvia.com](https://getsysvia.com) for current license details.
+To reach computers on different networks, sign in to the same account and open **Settings, General, Connect from anywhere** on both computers. Turn on **Use my Sysvia account to introduce my computers** and keep Sysvia running on both. They try a direct connection first and can use Sysvia's relay when needed. The trial uses direct connections; relay access requires a license. Relay usage limits depend on your account; see [getsysvia.com](https://getsysvia.com) for current license details.
 
 Keyboard and mouse sharing across screen edges still needs the same local network. For a computer elsewhere, open its remote screen instead.
 
@@ -187,7 +195,7 @@ Keyboard and mouse sharing across screen edges still needs the same local networ
 
 Connections between your computers are encrypted. Your files stay on your computers rather than in a cloud drive.
 
-- **You choose which computers connect.** Computers outside your account wait for you to accept them.
+- **Your account sets which computers connect.** In 2.4.4, both computers must be signed in to the same account. A computer on another account cannot connect, even if it was paired before.
 - **You allow screen access.** Choose which computers may view or control a screen. A sharing bar shows when someone is looking or listening.
 - **Sound needs its own permission.** Listening starts only after the sharing computer allows it, and the viewer can turn it off with the Sound button.
 - **You can take input back.** Press **Ctrl+Alt+Esc** (Mac: **Control+Option+Esc**) to return the keyboard and mouse to this computer.
@@ -330,13 +338,13 @@ Clicking an alert brings Sysvia forward and opens the page it was about: Compute
 
 ## Updating
 
-**From 2.0.0 or later.** Use the update offered by the app, or download the latest installer above. Computers signed in to the same account stay paired, and your folders stay as they are. Update every computer to **2.4.4**, then quit Sysvia fully and reopen it so every computer is running the new version. A computer on an older version does not connect to one on 2.4.4.
+**Moving to 2.4.4 from 2.0.0 or later.** When 2.4.4 is published, use the update offered by the app or download its installer. Update **every computer**, sign in to the **same account** on each, then quit Sysvia fully and reopen it. Your folders stay as they are, and same-account pairings are retained. Computers on older versions or another account do not connect to 2.4.4.
 
 **From 1.x.** Version 2.0 replaced the file sync engine (1.x used Syncthing), and 2.0 computers cannot sync with 1.x computers. So update all of them, then set them up again:
 
 1. Install the latest version on every computer. Until every computer is updated, the ones that are not will stop syncing with the ones that are.
 2. Current Sysvia versions do not read your old Syncthing setup. Your files are not touched, but the folders are not added for you. On each computer, add each folder again and choose the folder you already have on disk.
-3. Open **Computers** on each computer and pair them. Computers have new IDs in 2.0, so the old pairings do not carry over.
+3. Sign in to the same account on every computer, then open **Computers** to check the connections. Computers have new IDs in 2.0, so old 1.x pairings do not carry over.
 4. Share the folders between them. If both sides already hold the same files, nothing is sent again. Sysvia compares them and carries on.
 
 If an old copy of Syncthing is still running on a computer, quit it first. It can hold the port Sysvia needs.
@@ -411,7 +419,7 @@ Everything except `Ctrl+Alt+Esc` can be changed under **Settings, Shortcuts**.
 - Linux installers are 64-bit only (AppImage and `.deb`), and native Wayland input support is still in development.
 - For a folder that already exists, ignore patterns and versioning are not editable yet.
 - Folder sync needs both computers connected, either directly or through Sysvia's relay. Relay usage is subject to your account's allowance.
-- The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network with both computers on 2.4.1 or later. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
+- The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network, signed in to the same account with both computers on 2.4.4. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
 - Keyboard and mouse do not cross subnets, a VPN or the internet.
 - Remote screen and extended monitors need the computers to connect on one network or with [Connect from anywhere](#connect-from-anywhere) on both. The connection and any relay allowance affect the available quality and speed.
 - A Windows PC can lend its monitors only after the virtual display driver is installed (Windows 11, 64-bit).
