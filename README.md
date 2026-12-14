@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest"><b>Download Sysvia 2.4.1</b></a>
+<a href="https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest"><b>Download Sysvia</b></a>
 &nbsp;·&nbsp;
-<a href="#new-in-241">New in 2.4.1</a>
+<a href="#new-in-244">New in 2.4.4</a>
 &nbsp;·&nbsp;
 <a href="https://discord.gg/CjT8cNeh5h">Join Discord</a>
 &nbsp;·&nbsp;
@@ -39,27 +39,35 @@
 <a href="#reference">Reference</a>
 </p>
 
-## New in 2.4.1
+## New in 2.4.4
 
-<p align="center">
-<img src="media/release-2.4.1-banner.jpg" alt="Sysvia 2.4.1: copy here, paste there. Available for Windows, macOS and Linux; file copy and paste works between Windows and Mac, and between Windows computers." width="100%">
-</p>
+> [!IMPORTANT]
+> **2.4.4 is not published yet.** Until it is, the download links give 2.4.3, which does not have the changes this page describes for 2.4.4.
 
-**Copy files and folders on one computer and paste them on another.** Copy in Windows Explorer with **Ctrl+C** and paste in Mac Finder with **Cmd+V**, or copy on the Mac and paste on Windows. Right-click Copy and Paste work too, as does copying between two Windows computers. Folders arrive with everything inside them.
+**Try Sysvia free for 7 days on two computers, with no card, now on Windows too.** Sign up with your email and use every core feature. The 7 days start when your second computer signs in, or when your two computers first connect if that is sooner, and the top bar counts them down. During the trial computers connect directly; the relay comes with a license. When the trial ends nothing is deleted. If you already have a license, nothing changes for you. The 2.4.3 Windows installer was published without the trial; 2.4.4 includes it.
 
-Files usually move when you paste, over a connection of their own so the mouse and keyboard stay responsive. Keep the computer you copied on connected until the paste finishes. A Mac accepts up to **16 GB at a time**; Finder may wait while a large file arrives. A file changed since it was copied needs to be copied again. Turning **Clipboard sharing** off also turns file sharing off.
+**Your computers now connect only within your own account.** Keyboard and mouse, clipboard, files and screens all need both computers signed in to the same account. Two accounts on one computer each keep their own computers and screen arrangement.
 
-**Update both computers to 2.4.1 and quit Sysvia fully after installing.** Text, pictures and screenshots still work as before. File copy and paste is not available on Linux yet, and dragging a file between computers is not supported. Use folder sync for those transfers.
+**Update every computer to 2.4.4.** A computer on an older version is not recognised, so 2.4.4 does not connect to it.
 
-The [2.4.1 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.1) cover the full change. Installers are available for Windows, Apple silicon and Intel Macs, and 64-bit Linux (AppImage and Debian package).
+**Also fixed:**
 
-**Also added since 2.3.5:**
+- **Minimise** keeps Sysvia on the taskbar; **Close** still sends it to the tray.
+- On Windows, a reopened window could stay on an old picture and ignore clicks until Sysvia was restarted.
+- Signing in or creating an account with email could fail, sometimes saying the password was incorrect when it was not.
+- **Back** on the checkout screen returns you if you closed the payment page.
+- On Windows, keyboard and mouse sharing settings could fail to save.
 
+**New in 2.4.3:** on Windows, Microsoft Defender no longer reports Sysvia's timed wake as a threat. With **Let my other computers wake this one** turned on, Windows Security could show **Threat found: Trojan:Win32/Commando.C!ml** about every 15 minutes. It was a false alarm. The [2.4.3 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.3) have the details.
+
+**New in 2.4.2:** Sysvia notices monitors that are plugged in, unplugged or resized, and laptops that are docked or undocked, while it runs. Your other computers stay in reach, and you get your keyboard and mouse back if your monitors change while you are using another computer. If an empty folder takes the place of a synced one, for example after a drive is unplugged, Sysvia stops syncing it and asks you to **Choose location** instead of treating every file as deleted. Paired computers and the screen layout are saved with a backup copy, so a power cut should no longer reset them. The [2.4.2 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.2) have the details.
+
+**Also added since 2.3.7:**
+
+- **2.4.1:** copy files and folders on one computer and paste them on another, between a Windows computer and a Mac in both directions and between two Windows computers, with **Ctrl+C**/**Cmd+C** or right-click Copy. Folders arrive whole. Both computers need 2.4.1 or later. Not available on Linux yet.
 - **2.4.0:** faster first opening of extended monitors, monitor windows that stay above other apps, a **Show here** button when screens are switched away, and **Ctrl+Alt+E** to send this computer's desktop to connected computers. Each computer can choose whether to ask first.
 - **2.3.9:** clearer sound from another computer, with fixes for bursts of static and fewer interruptions across different networks.
 - **2.3.8:** a shortcut of your choice for each computer, quick switching between connected desktops, and sound sharing from Macs running macOS 13 or later. Allowed sound starts with the remote screen, and the Sound button remembers your choice.
-- **2.3.7:** cleaner screen-session disconnects and clearer handling when a computer is already lending its monitors.
-- **2.3.6:** **Ctrl+Alt+3** to switch lent monitors between desktops, improved shortcut recording and confirmations, more careful pairing, and the [Sysvia Discord](https://discord.gg/CjT8cNeh5h).
 
 See [all releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases) for earlier changes.
 
@@ -165,7 +173,7 @@ Sysvia keeps folders in sync between your computers and lets one keyboard and mo
 
 ## How it works
 
-Install Sysvia on each computer and sign in. Your computers can find each other on the same network. Computers on another account wait for you to accept them before connecting.
+Install Sysvia on each computer and sign in to the same account. Your computers can find each other on the same network. Computers on another account do not connect.
 
 Choose which folders to share, then set up a desk if you also want one keyboard and mouse across your computers. Folder sync and input sharing can be used independently. Remote screens and extended monitors have their own permission controls.
 
@@ -245,7 +253,7 @@ The Sysvia interface in Sage, shown with sample computers and files. Select any 
 
 ## Install
 
-Download the installer for your computer from the [latest release, Sysvia 2.4.1](https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest). Create an account at [getsysvia.com](https://getsysvia.com) and sign in to the app; see the website for current license options.
+Download the installer for your computer from the [latest release](https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest). Create an account at [getsysvia.com](https://getsysvia.com) and sign in to the app; see the website for current license options.
 
 | Computer | File |
 | --- | --- |
@@ -270,7 +278,7 @@ The app checks this repository for updates a few seconds after launch, every ten
 
 <br>
 
-The SHA256 of each 2.4.1 installer and macOS update ZIP is in [SHA256SUMS](SHA256SUMS), followed by checksums for earlier downloads. To check your copy:
+The SHA256 of each 2.4.3 installer and macOS update ZIP is in [SHA256SUMS](SHA256SUMS), followed by checksums for earlier downloads. To check your copy:
 
 ```powershell
 # Windows
@@ -322,7 +330,7 @@ Clicking an alert brings Sysvia forward and opens the page it was about: Compute
 
 ## Updating
 
-**From 2.0.0 or later.** Use the update offered by the app, or download the latest installer above. Your computers stay paired and your folders stay as they are. Update every computer to **2.4.1**, then quit Sysvia fully and reopen it so every computer is running the new version. Cross-platform file copy and paste needs the new version on both ends.
+**From 2.0.0 or later.** Use the update offered by the app, or download the latest installer above. Computers signed in to the same account stay paired, and your folders stay as they are. Update every computer to **2.4.4**, then quit Sysvia fully and reopen it so every computer is running the new version. A computer on an older version does not connect to one on 2.4.4.
 
 **From 1.x.** Version 2.0 replaced the file sync engine (1.x used Syncthing), and 2.0 computers cannot sync with 1.x computers. So update all of them, then set them up again:
 
@@ -346,7 +354,7 @@ From then on Sysvia looks for new builds in the [beta releases](https://github.c
 
 ## Set up a desk
 
-Install and open Sysvia on each computer. Then:
+Install and open Sysvia on each computer, and sign in to the same account on each. Then:
 
 1. On the computer whose keyboard you want to use, open **Input sharing** and choose **Host this desk**.
 2. On the other computer, choose **Join** and enter the host's LAN address. Input sharing can copy it for you.
@@ -403,7 +411,7 @@ Everything except `Ctrl+Alt+Esc` can be changed under **Settings, Shortcuts**.
 - Linux installers are 64-bit only (AppImage and `.deb`), and native Wayland input support is still in development.
 - For a folder that already exists, ignore patterns and versioning are not editable yet.
 - Folder sync needs both computers connected, either directly or through Sysvia's relay. Relay usage is subject to your account's allowance.
-- The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network with both computers on 2.4.1. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
+- The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network with both computers on 2.4.1 or later. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
 - Keyboard and mouse do not cross subnets, a VPN or the internet.
 - Remote screen and extended monitors need the computers to connect on one network or with [Connect from anywhere](#connect-from-anywhere) on both. The connection and any relay allowance affect the available quality and speed.
 - A Windows PC can lend its monitors only after the virtual display driver is installed (Windows 11, 64-bit).
