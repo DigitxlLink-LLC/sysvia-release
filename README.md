@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/DigitxlLink-LLC/sysvia-release?display_name=tag&style=flat-square&color=2bb5a0&label=release"></a>
-<img alt="Platforms: Windows, macOS and Linux" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-1f2937?style=flat-square">
+<img alt="2.4.4 platforms: Windows and macOS" src="https://img.shields.io/badge/2.4.4-Windows%20%C2%B7%20macOS-1f2937?style=flat-square">
 <img alt="Peer to peer, no cloud" src="https://img.shields.io/badge/architecture-peer--to--peer-1f2937?style=flat-square">
 <img alt="TLS encrypted" src="https://img.shields.io/badge/transport-TLS-1f2937?style=flat-square">
 <img alt="Signed and notarized on macOS" src="https://img.shields.io/badge/macOS-signed%20%26%20notarized-1f2937?style=flat-square">
@@ -12,72 +12,84 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest"><b>Download Sysvia</b></a>
-&nbsp;·&nbsp;
-<a href="#new-in-244">New in 2.4.4</a>
-&nbsp;·&nbsp;
-<a href="https://discord.gg/CjT8cNeh5h">Join Discord</a>
-&nbsp;·&nbsp;
-<a href="#see-it-in-action">See it</a>
-&nbsp;·&nbsp;
-<a href="#install">Install</a>
-&nbsp;·&nbsp;
-<a href="#how-it-works">How it works</a>
-&nbsp;·&nbsp;
-<a href="#security">Security</a>
-&nbsp;·&nbsp;
-<a href="#notifications">Notifications</a>
-&nbsp;·&nbsp;
-<a href="#shortcuts-and-game-mode">Game mode</a>
-&nbsp;·&nbsp;
+<a href="#install"><b>Download Sysvia</b></a>
+&nbsp;&middot;&nbsp;
+<a href="#new-in-244">What's new</a>
+&nbsp;&middot;&nbsp;
+<a href="#see-it-in-action">See it in action</a>
+&nbsp;&middot;&nbsp;
 <a href="#updating">Updating</a>
-&nbsp;·&nbsp;
-<a href="#beta-program">Beta program</a>
-&nbsp;·&nbsp;
-<a href="#set-up-a-desk">Set up a desk</a>
-&nbsp;·&nbsp;
-<a href="#reference">Reference</a>
+&nbsp;&middot;&nbsp;
+<a href="https://discord.gg/CjT8cNeh5h">Join Discord</a>
 </p>
+
+## Install
+
+**Sysvia 2.4.4 for Windows and macOS**
+
+| Computer | Installer |
+| --- | --- |
+| Windows x64 | [Sysvia-2.4.4-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.4/Sysvia-2.4.4-win-x64.exe) |
+| Mac with Apple silicon | [Sysvia-2.4.4-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.4/Sysvia-2.4.4-mac-arm64.dmg) |
+| Mac with an Intel processor | [Sysvia-2.4.4-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.4/Sysvia-2.4.4-mac-x64.dmg) |
+
+> [!IMPORTANT]
+> Update every computer you use together to 2.4.4, sign in to the same Sysvia account, then quit and reopen the app on each computer. Computers running earlier versions cannot connect to 2.4.4.
+
+**Linux (2.4.2).** Download the [64-bit AppImage](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.2/Sysvia-2.4.2-linux-x86_64.AppImage) or [Debian/Ubuntu package](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.2/Sysvia-2.4.2-linux-amd64.deb). Make the AppImage executable before running it, or install the `.deb` with your package manager. Use these builds with compatible earlier versions. Native Wayland input support is still in development.
+
+**Windows.** Run the installer. It installs per machine, asks for a directory (default `C:\Program Files\Sysvia`), and adds Start menu and desktop shortcuts. Allow the installer to set up the network access Sysvia needs.
+
+**macOS.** Open the `.dmg` and drag Sysvia into Applications. The app is signed and Apple-notarized. On first launch macOS asks for Local Network access, and keyboard and mouse sharing needs the permissions listed under [macOS permissions](#macos-permissions). Not sure which Mac you have? Apple menu, then About This Mac: "Chip" says Apple M1 or similar, "Processor" says Intel.
+
+Create an account at [getsysvia.com](https://getsysvia.com) and sign in to Sysvia on each computer.
+
+<details>
+<summary>Verify the download</summary>
+
+<br>
+
+Compare your download with the matching filename in [SHA256SUMS](SHA256SUMS).
+
+```powershell
+# Windows
+Get-FileHash .\Sysvia-*-win-x64.exe -Algorithm SHA256
+```
+
+```sh
+# macOS
+shasum -a 256 ~/Downloads/Sysvia-*.dmg
+```
+
+```sh
+# Linux
+sha256sum ~/Downloads/Sysvia-*-linux-*
+```
+
+</details>
 
 ## New in 2.4.4
 
-> [!IMPORTANT]
-> **2.4.4 is not published yet.** Until it is, the download links give 2.4.3, which does not have the changes this page describes for 2.4.4.
-
 <p align="center">
-<img src="media/release-2.4.4-banner.jpg" alt="Sysvia 2.4.4: your computers, your account. The original Sysvia desk-photo cover." width="100%">
+<img src="media/release-2.4.4-banner.jpg" alt="Sysvia 2.4.4. Your computers, your account." width="100%">
 </p>
 
-**Your computers now connect only within your own account.** Keyboard and mouse, clipboard, files and screens all need both computers signed in to the same account. Two accounts on one computer each keep their own computers and screen arrangement. A computer on another account stays paused until it signs in to yours. Removing a computer from your account disconnects it until someone signs in on it again, and reinstalling no longer counts it twice toward your license limit.
+**Connect computers on the same account.** File sync, clipboard, keyboard and mouse sharing, and remote screens require both computers to be signed in to the same Sysvia account. Each account keeps its own computers and screen layout. Reinstalling on the same computer counts as one device toward your license limit.
 
-**Update every computer to 2.4.4 when it is released.** A computer on an older version is not recognised, so 2.4.4 does not connect to it. After installing, quit Sysvia fully on every computer and open it again.
+<img src="media/release-2.4.4-account-computers.svg" alt="Two computers on the same account connect. A computer on another account stays paused." width="100%">
 
-<img src="media/release-2.4.4-account-computers.svg" alt="Illustrated connection rule: two computers on your account connect, while another account's computer stays paused. Update all computers to 2.4.4." width="100%">
+**Try Sysvia free on Windows.** Sign up with your email to try all core features on two computers for seven days. No payment card is required. The trial starts when you sign in on your second computer or when the two computers first connect, whichever comes first. Trial connections are direct. Relay access is included with a license.
 
-**Try Sysvia free for 7 days on two computers, with no card, now on Windows too.** Sign up with your email and use every core feature. The 7 days start when your second computer signs in, or when your two computers first connect if that is sooner, and the top bar counts them down. During the trial computers connect directly; the relay comes with a license. When the trial ends nothing is deleted. An existing lifetime license stays yours; the trial does not change it. The 2.4.3 Windows installer was published without the trial; 2.4.4 includes it.
+<img src="media/release-2.4.4-windows-trial.svg" alt="The Sysvia trial countdown shows the time remaining in days or hours." width="100%">
 
-<img src="media/release-2.4.4-windows-trial.svg" alt="The Windows trial in 2.4.4: seven days on two computers with no card, with the original app countdown showing sample day and hour states." width="100%">
+**Other improvements**
 
-**Also fixed:**
+- Minimizing keeps Sysvia on the taskbar. Closing the window sends it to the tray.
+- On Windows, reopened windows respond correctly after minimizing, and keyboard and mouse sharing settings save when you make several changes together.
+- Email sign-in and sign-up open a verification window when needed.
+- The **Back** button returns to the previous screen if you close checkout.
 
-- **Minimise** keeps Sysvia on the taskbar; **Close** still sends it to the tray.
-- On Windows, a reopened window could stay on an old picture and ignore clicks until Sysvia was restarted.
-- Signing in or creating an account with email could fail, sometimes saying the password was incorrect when it was not.
-- **Back** on the checkout screen returns you if you closed the payment page.
-- On Windows, keyboard and mouse sharing settings could fail to save.
-
-**New in 2.4.3:** on Windows, Microsoft Defender no longer reports Sysvia's timed wake as a threat. With **Let my other computers wake this one** turned on, Windows Security could show **Threat found: Trojan:Win32/Commando.C!ml** about every 15 minutes. It was a false alarm. The [2.4.3 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.3) have the details.
-
-**New in 2.4.2:** Sysvia notices monitors that are plugged in, unplugged or resized, and laptops that are docked or undocked, while it runs. Your other computers stay in reach, and you get your keyboard and mouse back if your monitors change while you are using another computer. If an empty folder takes the place of a synced one, for example after a drive is unplugged, Sysvia stops syncing it and asks you to **Choose location** instead of treating every file as deleted. Paired computers and the screen layout are saved with a backup copy, so a power cut should no longer reset them. The [2.4.2 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.2) have the details.
-
-**Also added since 2.3.7:**
-
-- **2.4.1:** copy files and folders on one computer and paste them on another, between a Windows computer and a Mac in both directions and between two Windows computers, with **Ctrl+C**/**Cmd+C** or right-click Copy. Folders arrive whole. Both computers need 2.4.1 or later. Not available on Linux yet.
-- **2.4.0:** faster first opening of extended monitors, monitor windows that stay above other apps, a **Show here** button when screens are switched away, and **Ctrl+Alt+E** to send this computer's desktop to connected computers. Each computer can choose whether to ask first.
-- **2.3.9:** clearer sound from another computer, with fixes for bursts of static and fewer interruptions across different networks.
-- **2.3.8:** a shortcut of your choice for each computer, quick switching between connected desktops, and sound sharing from Macs running macOS 13 or later. Allowed sound starts with the remote screen, and the Sound button remembers your choice.
-
-See [all releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases) for earlier changes.
+[2.4.4 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.4) &middot; [All releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases)
 
 ## See it in action
 
@@ -187,7 +199,7 @@ Choose which folders to share, then set up a desk if you also want one keyboard 
 
 ### Connect from anywhere
 
-To reach computers on different networks, sign in to the same account and open **Settings, General, Connect from anywhere** on both computers. Turn on **Use my Sysvia account to introduce my computers** and keep Sysvia running on both. They try a direct connection first and can use Sysvia's relay when needed. The trial uses direct connections; relay access requires a license. Relay usage limits depend on your account; see [getsysvia.com](https://getsysvia.com) for current license details.
+To reach computers on different networks, sign in to the same account and open **Settings, General, Connect from anywhere** on both computers. Turn on **Use my Sysvia account to introduce my computers** and keep Sysvia running on both. They try a direct connection first and can use Sysvia's relay when needed. The trial uses direct connections. Relay access requires a license. Relay usage limits depend on your account; see [getsysvia.com](https://getsysvia.com) for current license details.
 
 Keyboard and mouse sharing across screen edges still needs the same local network. For a computer elsewhere, open its remote screen instead.
 
@@ -259,52 +271,6 @@ The Sysvia interface in Sage, shown with sample computers and files. Select any 
 
 [Screenshot details and capture instructions](media/screenshots/README.md).
 
-## Install
-
-Download the installer for your computer from the [latest release](https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest). Create an account at [getsysvia.com](https://getsysvia.com) and sign in to the app; see the website for current license options.
-
-| Computer | File |
-| --- | --- |
-| Windows (x64) | `Sysvia-<version>-win-x64.exe` |
-| Mac with Apple silicon (M1 and later) | `Sysvia-<version>-mac-arm64.dmg` |
-| Mac with an Intel processor | `Sysvia-<version>-mac-x64.dmg` |
-| Linux, 64-bit (any distribution) | `Sysvia-<version>-linux-x86_64.AppImage` |
-| Linux, Debian or Ubuntu, 64-bit | `Sysvia-<version>-linux-amd64.deb` |
-
-In the file names, `<version>` is the number of the release you download. The [Releases page](https://github.com/DigitxlLink-LLC/sysvia-release/releases) has the release notes for every version.
-
-**Windows.** Run the installer. It installs per machine, asks for a directory (default `C:\Program Files\Sysvia`), and adds Start menu and desktop shortcuts. Allow the installer to set up the network access Sysvia needs.
-
-**macOS.** Open the `.dmg` and drag Sysvia into Applications. The app is signed and notarized by Apple. On first launch macOS asks for Local Network access, and keyboard and mouse sharing needs the permissions listed under [macOS permissions](#macos-permissions). Not sure which Mac you have? Apple menu, then About This Mac: "Chip" says Apple M1 or similar, "Processor" says Intel.
-
-**Linux.** For the AppImage, make it executable (`chmod +x Sysvia-<version>-linux-x86_64.AppImage`) and run it. For the `.deb`, install it with your package manager, for example `sudo apt install ./Sysvia-<version>-linux-amd64.deb`. Both are 64-bit builds. Keyboard and mouse sharing depends on your desktop session, and native Wayland input support is still in development.
-
-The app checks this repository for updates a few seconds after launch, every ten minutes while it is running, and when you come back to its window or wake the computer.
-
-<details>
-<summary>Verify the download</summary>
-
-<br>
-
-The SHA256 of each 2.4.3 installer and macOS update ZIP is in [SHA256SUMS](SHA256SUMS), followed by checksums for earlier downloads. To check your copy:
-
-```powershell
-# Windows
-Get-FileHash .\Sysvia-*-win-x64.exe -Algorithm SHA256
-```
-
-```sh
-# macOS
-shasum -a 256 ~/Downloads/Sysvia-*.dmg
-```
-
-```sh
-# Linux
-sha256sum ~/Downloads/Sysvia-*-linux-*
-```
-
-</details>
-
 ## Notifications
 
 Sysvia can tell you about things while it sits in the tray, on Windows and macOS. It watches the sync engine itself, so alerts arrive whether or not the window is open.
@@ -338,7 +304,7 @@ Clicking an alert brings Sysvia forward and opens the page it was about: Compute
 
 ## Updating
 
-**Moving to 2.4.4 from 2.0.0 or later.** When 2.4.4 is published, use the update offered by the app or download its installer. Update **every computer**, sign in to the **same account** on each, then quit Sysvia fully and reopen it. Your folders stay as they are, and same-account pairings are retained. Computers on older versions or another account do not connect to 2.4.4.
+**Moving to 2.4.4 from 2.0.0 or later.** Open **Updates** in **Settings** or download the installer above. Sign in to the same account on every computer and quit and reopen Sysvia after installing. Your folders and same-account pairings carry over. If you use a Linux computer in your setup, keep the computers it connects to on compatible versions until a newer Linux build is available.
 
 **From 1.x.** Version 2.0 replaced the file sync engine (1.x used Syncthing), and 2.0 computers cannot sync with 1.x computers. So update all of them, then set them up again:
 
@@ -416,7 +382,7 @@ Everything except `Ctrl+Alt+Esc` can be changed under **Settings, Shortcuts**.
 ## Current limits
 
 - Using a Mac as an extra monitor for a Windows PC is a preview: the picture can be much less smooth than the other direction.
-- Linux installers are 64-bit only (AppImage and `.deb`), and native Wayland input support is still in development.
+- The Linux installers are 64-bit. See [Install](#install) for the current Linux version and compatibility.
 - For a folder that already exists, ignore patterns and versioning are not editable yet.
 - Folder sync needs both computers connected, either directly or through Sysvia's relay. Relay usage is subject to your account's allowance.
 - The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network, signed in to the same account with both computers on 2.4.4. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
