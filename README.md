@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/DigitxlLink-LLC/sysvia-release?display_name=tag&style=flat-square&color=2bb5a0&label=release"></a>
-<img alt="2.4.4 platforms: Windows and macOS" src="https://img.shields.io/badge/2.4.4-Windows%20%C2%B7%20macOS-1f2937?style=flat-square">
+<img alt="2.4.5 platforms: Windows and macOS" src="https://img.shields.io/badge/2.4.5-Windows%20%C2%B7%20macOS-1f2937?style=flat-square">
 <img alt="Peer to peer, no cloud" src="https://img.shields.io/badge/architecture-peer--to--peer-1f2937?style=flat-square">
 <img alt="TLS encrypted" src="https://img.shields.io/badge/transport-TLS-1f2937?style=flat-square">
 <img alt="Signed and notarized on macOS" src="https://img.shields.io/badge/macOS-signed%20%26%20notarized-1f2937?style=flat-square">
@@ -14,7 +14,7 @@
 <p align="center">
 <a href="#install"><b>Download Sysvia</b></a>
 &nbsp;&middot;&nbsp;
-<a href="#new-in-244">What's new</a>
+<a href="#new-in-245">What's new</a>
 &nbsp;&middot;&nbsp;
 <a href="#see-it-in-action">See it in action</a>
 &nbsp;&middot;&nbsp;
@@ -25,16 +25,16 @@
 
 ## Install
 
-**Sysvia 2.4.4 for Windows and macOS**
+**Sysvia 2.4.5 for Windows and macOS**
 
 | Computer | Installer |
 | --- | --- |
-| Windows x64 | [Sysvia-2.4.4-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.4/Sysvia-2.4.4-win-x64.exe) |
-| Mac with Apple silicon | [Sysvia-2.4.4-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.4/Sysvia-2.4.4-mac-arm64.dmg) |
-| Mac with an Intel processor | [Sysvia-2.4.4-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.4/Sysvia-2.4.4-mac-x64.dmg) |
+| Windows x64 | [Sysvia-2.4.5-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.5/Sysvia-2.4.5-win-x64.exe) |
+| Mac with Apple silicon | [Sysvia-2.4.5-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.5/Sysvia-2.4.5-mac-arm64.dmg) |
+| Mac with an Intel processor | [Sysvia-2.4.5-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.5/Sysvia-2.4.5-mac-x64.dmg) |
 
 > [!IMPORTANT]
-> Update every computer you use together to 2.4.4, sign in to the same Sysvia account, then quit and reopen the app on each computer. Computers running earlier versions cannot connect to 2.4.4.
+> Update every computer you use together to 2.4.5, sign in to the same Sysvia account, then quit and reopen the app on each computer. Computers running versions earlier than 2.4.4 cannot connect.
 
 **Linux (2.4.2).** Download the [64-bit AppImage](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.2/Sysvia-2.4.2-linux-x86_64.AppImage) or [Debian/Ubuntu package](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.2/Sysvia-2.4.2-linux-amd64.deb). Make the AppImage executable before running it, or install the `.deb` with your package manager. Use these builds with compatible earlier versions. Native Wayland input support is still in development.
 
@@ -68,28 +68,26 @@ sha256sum ~/Downloads/Sysvia-*-linux-*
 
 </details>
 
-## New in 2.4.4
+## New in 2.4.5
 
 <p align="center">
-<img src="media/release-2.4.4-banner.jpg" alt="Sysvia 2.4.4. Your computers, your account." width="100%">
+<img src="media/release-2.4.5-banner.jpg" alt="Sysvia 2.4.5. Mac shortcuts for remote control." width="100%">
 </p>
 
-**Connect computers on the same account.** File sync, clipboard, keyboard and mouse sharing, and remote screens require both computers to be signed in to the same Sysvia account. Each account keeps its own computers and screen layout. Reinstalling on the same computer counts as one device toward your license limit.
+**Better keyboard and mouse controls when you view another computer from a Mac.**
 
-<img src="media/release-2.4.4-account-computers.svg" alt="Two computers on the same account connect. A computer on another account stays paused." width="100%">
+- **Control-click** sends a right-click while you view another computer's screen.
+- **Command shortcuts work on a remote Windows or Linux computer.** Use **Command+C** to copy and **Command+V** to paste. Pressing Command by itself still opens the Start menu on Windows.
+
+<img src="media/release-2.4.5-mac-remote-input.svg" alt="Control-click sends a right-click. Command acts as Control on remote Windows or Linux computers that support the new mapping." width="100%">
+
+Command shortcuts need 2.4.5 on both computers. If the remote session uses the browser video fallback, use **Control** for Windows and Linux shortcuts.
 
 **Try Sysvia free on Windows.** Sign up with your email to try all core features on two computers for seven days. No payment card is required. The trial starts when you sign in on your second computer or when the two computers first connect, whichever comes first. Trial connections are direct. Relay access is included with a license.
 
 <img src="media/release-2.4.4-windows-trial.svg" alt="The Sysvia trial countdown shows the time remaining in days or hours." width="100%">
 
-**Other improvements**
-
-- Minimizing keeps Sysvia on the taskbar. Closing the window sends it to the tray.
-- On Windows, reopened windows respond correctly after minimizing, and keyboard and mouse sharing settings save when you make several changes together.
-- Email sign-in and sign-up open a verification window when needed.
-- The **Back** button returns to the previous screen if you close checkout.
-
-[2.4.4 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.4) &middot; [All releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases)
+[2.4.5 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.5) &middot; [All releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases)
 
 ## See it in action
 
@@ -207,7 +205,7 @@ Keyboard and mouse sharing across screen edges still needs the same local networ
 
 Connections between your computers are encrypted. Your files stay on your computers rather than in a cloud drive.
 
-- **Your account sets which computers connect.** In 2.4.4, both computers must be signed in to the same account. A computer on another account cannot connect, even if it was paired before.
+- **Your account sets which computers connect.** Since 2.4.4, both computers must be signed in to the same account. A computer on another account cannot connect, even if it was paired before.
 - **You allow screen access.** Choose which computers may view or control a screen. A sharing bar shows when someone is looking or listening.
 - **Sound needs its own permission.** Listening starts only after the sharing computer allows it, and the viewer can turn it off with the Sound button.
 - **You can take input back.** Press **Ctrl+Alt+Esc** (Mac: **Control+Option+Esc**) to return the keyboard and mouse to this computer.
@@ -304,7 +302,7 @@ Clicking an alert brings Sysvia forward and opens the page it was about: Compute
 
 ## Updating
 
-**Moving to 2.4.4 from 2.0.0 or later.** Open **Updates** in **Settings** or download the installer above. Sign in to the same account on every computer and quit and reopen Sysvia after installing. Your folders and same-account pairings carry over. If you use a Linux computer in your setup, keep the computers it connects to on compatible versions until a newer Linux build is available.
+**Moving to 2.4.5 from 2.0.0 or later.** Open **Updates** in **Settings** or download the installer above. Sign in to the same account on every computer and quit and reopen Sysvia after installing. Your folders and same-account pairings carry over. If you use a Linux computer in your setup, keep the computers it connects to on compatible versions until a newer Linux build is available.
 
 **From 1.x.** Version 2.0 replaced the file sync engine (1.x used Syncthing), and 2.0 computers cannot sync with 1.x computers. So update all of them, then set them up again:
 
@@ -385,7 +383,7 @@ Everything except `Ctrl+Alt+Esc` can be changed under **Settings, Shortcuts**.
 - The Linux installers are 64-bit. See [Install](#install) for the current Linux version and compatibility.
 - For a folder that already exists, ignore patterns and versioning are not editable yet.
 - Folder sync needs both computers connected, either directly or through Sysvia's relay. Relay usage is subject to your account's allowance.
-- The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network, signed in to the same account with both computers on 2.4.4. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
+- The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network, signed in to the same account with both computers on 2.4.4 or later. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
 - Keyboard and mouse do not cross subnets, a VPN or the internet.
 - Remote screen and extended monitors need the computers to connect on one network or with [Connect from anywhere](#connect-from-anywhere) on both. The connection and any relay allowance affect the available quality and speed.
 - A Windows PC can lend its monitors only after the virtual display driver is installed (Windows 11, 64-bit).
