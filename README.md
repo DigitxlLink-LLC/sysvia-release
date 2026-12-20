@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/DigitxlLink-LLC/sysvia-release?display_name=tag&style=flat-square&color=2bb5a0&label=release"></a>
-<img alt="2.4.5 platforms: Windows and macOS" src="https://img.shields.io/badge/2.4.5-Windows%20%C2%B7%20macOS-1f2937?style=flat-square">
+<a href="https://github.com/DigitxlLink-LLC/sysvia-release/releases"><img alt="Total downloads across all releases" src="https://img.shields.io/github/downloads/DigitxlLink-LLC/sysvia-release/total?style=flat-square&color=1f2937&label=downloads"></a>
 <img alt="Peer to peer, no cloud" src="https://img.shields.io/badge/architecture-peer--to--peer-1f2937?style=flat-square">
 <img alt="TLS encrypted" src="https://img.shields.io/badge/transport-TLS-1f2937?style=flat-square">
 <img alt="Signed and notarized on macOS" src="https://img.shields.io/badge/macOS-signed%20%26%20notarized-1f2937?style=flat-square">
