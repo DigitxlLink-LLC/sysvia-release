@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="830" viewBox="0 0 1520 830" role="img" aria-labelledby="title desc"><title id="title">Remote access for Windows</title><desc id="desc">Enable either option in Settings under General. Choose which computers may view or control this PC.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#203e35;font-weight:400}.title{font-weight:550;letter-spacing:-1.8px}.muted{fill:#65736a}.label{letter-spacing:2px;font-weight:600}.strong{font-weight:600}.motion{transform-box:view-box}@media(prefers-reduced-motion:reduce){.motion{animation:none!important}}.step{animation:step 5s ease-in-out infinite}@keyframes step{0%,30%{transform:translateY(0)}48%,78%{transform:translateY(222px)}100%{transform:translateY(0)}}</style><rect x="0" y="0" width="1520" height="830" rx="0" fill="#f5f4ee" /><text x="64" y="64" font-size="21" class="label" >WINDOWS</text><text x="64" y="142" font-size="56" class="title">Connect to a locked PC</text><text x="64" y="190" font-size="27" class="muted" >Choose how to reach your PC in Settings &gt; General. Both options are off by default.</text>
+    <rect x="64" y="244" width="520" height="410" rx="18" fill="#203e35" />
+    <g transform="translate(324 408)" stroke="#e8ecdf" fill="none" stroke-width="6" stroke-linecap="round">
+      <rect x="-36" y="-5" width="72" height="58" rx="10"/>
+      <path d="M-22-6v-15a22 22 0 0 1 44 0v15M0 18v13"/>
+    </g>
+    <text x="324" y="528" font-size="30" text-anchor="middle" style="fill:#fffef9">Windows PC</text>
+    <rect x="634" y="244" width="822" height="188" rx="16" fill="#fffef9" stroke="#d7dcd1"/>
+    <text x="674" y="309" font-size="35" class="strong">Lock screen access</text>
+    <text x="674" y="360" font-size="26" class="muted" >On the Remote page, choose which computers</text>
+    <text x="674" y="395" font-size="26" class="muted" >can see the lock screen.</text>
+    <rect x="634" y="466" width="822" height="188" rx="16" fill="#fffef9" stroke="#d7dcd1"/>
+    <text x="674" y="531" font-size="35" class="strong">Before sign-in access</text>
+    <text x="674" y="582" font-size="26" class="muted" >Choose which computers can connect after a restart,</text>
+    <text x="674" y="617" font-size="26" class="muted" >before anyone signs in to Windows.</text>
+    <rect class="motion step" x="634" y="244" width="822" height="188" rx="16" stroke="#37634e" stroke-width="4" fill="none"/>
+    <path d="M64 768L1456 768" stroke="#d7dcd1" stroke-width="2" fill="none" /><text x="64" y="806" font-size="20" class="muted" >To sign in remotely, allow the connecting computer to control the PC.</text><text x="1456" y="806" font-size="21" class="label" text-anchor="end">SYSVIA / 3.0.0</text></svg>

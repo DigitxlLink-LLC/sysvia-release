@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="720" viewBox="0 0 1520 720" role="img" aria-labelledby="title desc"><title id="title">Copy and paste across a remote screen</title><desc id="desc">Copy text on either computer and paste it on the other while controlling a remote screen.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#203e35;font-weight:400}.title{font-weight:550;letter-spacing:-1.8px}.muted{fill:#65736a}.label{letter-spacing:2px;font-weight:600}.strong{font-weight:600}.motion{transform-box:view-box}@media(prefers-reduced-motion:reduce){.motion{animation:none!important}}.paste{animation:paste 5s ease-in-out infinite}@keyframes paste{0%,28%{opacity:0}45%,90%{opacity:1}100%{opacity:0}}</style><rect x="0" y="0" width="1520" height="720" rx="0" fill="#f5f4ee" /><text x="64" y="64" font-size="21" class="label" >REMOTE CONTROL</text><text x="64" y="142" font-size="56" class="title">Copy text between computers</text><text x="64" y="190" font-size="27" class="muted" >Turn on Clipboard sharing under Input sharing on both computers.</text>
+    <rect x="64" y="246" width="640" height="320" rx="16" fill="#fffef9" stroke="#d7dcd1"/>
+    <rect x="816" y="246" width="640" height="320" rx="16" fill="#fffef9" stroke="#d7dcd1"/>
+    <text x="104" y="307" font-size="21" class="label" >YOUR MAC</text>
+    <text x="856" y="307" font-size="21" class="label" >REMOTE WINDOWS PC</text>
+    <text x="104" y="389" font-size="37" class="title">Command + C</text>
+    <text x="856" y="389" font-size="37" class="title">Control + V</text>
+    <rect x="104" y="435" width="560" height="83" rx="10" fill="#e8ecdf" />
+    <rect x="856" y="435" width="560" height="83" rx="10" fill="#e8ecdf" />
+    <text x="384" y="487" font-size="30" text-anchor="middle" class="strong">Meeting at 10:30</text>
+    <g class="motion paste"><text x="1136" y="487" font-size="30" text-anchor="middle" class="strong">Meeting at 10:30</text></g>
+    <path d="M728 476h64m-15-15 15 15-15 15" fill="none" stroke="#37634e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M64 658L1456 658" stroke="#d7dcd1" stroke-width="2" fill="none" /><text x="64" y="696" font-size="20" class="muted" >You can also copy from the remote screen and paste on your computer.</text><text x="1456" y="696" font-size="21" class="label" text-anchor="end">SYSVIA / 3.0.0</text></svg>
