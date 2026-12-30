@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="650" viewBox="0 0 1520 650" role="img" aria-labelledby="title desc"><title id="title">Staying signed in</title><desc id="desc">After an unexpected shutdown, Sysvia can use a backup if your saved sign-in is damaged.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#203e35;font-weight:400}.title{font-weight:550;letter-spacing:-1.8px}.muted{fill:#65736a}.label{letter-spacing:2px;font-weight:600}.strong{font-weight:600}.motion{transform-box:view-box}@media(prefers-reduced-motion:reduce){.motion{animation:none!important}}.wake{animation:wake 6s ease-in-out infinite}@keyframes wake{0%,15%{opacity:0}35%,89%{opacity:1}100%{opacity:0}}</style><rect x="0" y="0" width="1520" height="650" rx="0" fill="#f5f4ee" /><text x="64" y="64" font-size="21" class="label" >ACCOUNT</text><text x="64" y="142" font-size="56" class="title">After an unexpected shutdown</text><text x="64" y="190" font-size="27" class="muted" >If your saved sign-in is damaged, Sysvia can restore it from a backup.</text>
+    <rect x="64" y="240" width="1392" height="292" rx="18" fill="#fffef9" stroke="#d7dcd1"/>
+    <g transform="translate(146 300)">
+      <rect x="0" y="0" width="226" height="145" rx="12" fill="#203e35" />
+      <rect x="9" y="9" width="208" height="127" rx="6" fill="#2c4d41" />
+      <path d="M113 145v25m-42 0h84" stroke="#203e35" stroke-width="10" stroke-linecap="round"/>
+      <g class="motion wake">
+        <rect x="9" y="9" width="208" height="127" rx="6" fill="#e8ecdf" />
+        <circle cx="113" cy="72" r="36" fill="#37634e"/>
+        <path d="M96 72l12 12 23-26" fill="none" stroke="#fffef9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <path d="M452 290L452 482" stroke="#d7dcd1" stroke-width="2" fill="none" />
+    <text x="520" y="354" font-size="41" class="title">Reopen Sysvia</text>
+    <text x="520" y="410" font-size="29" class="muted" >Your computer can stay signed in and available to</text>
+    <text x="520" y="450" font-size="29" class="muted" >your other computers when it comes back online.</text>
+    <path d="M64 588L1456 588" stroke="#d7dcd1" stroke-width="2" fill="none" /><text x="64" y="626" font-size="20" class="muted" >This fix applies to sign-ins saved on your computer.</text><text x="1456" y="626" font-size="21" class="label" text-anchor="end">SYSVIA / 2.5.1</text></svg>
