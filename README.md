@@ -14,7 +14,7 @@
 <p align="center">
 <a href="#install"><b>Download Sysvia</b></a>
 &nbsp;&middot;&nbsp;
-<a href="#new-in-245">What's new</a>
+<a href="#new-in-251">What's new</a>
 &nbsp;&middot;&nbsp;
 <a href="#see-it-in-action">See it in action</a>
 &nbsp;&middot;&nbsp;
@@ -25,16 +25,16 @@
 
 ## Install
 
-**Sysvia 2.4.5 for Windows and macOS**
+**Sysvia 2.5.1 for Windows and macOS**
 
 | Computer | Installer |
 | --- | --- |
-| Windows x64 | [Sysvia-2.4.5-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.5/Sysvia-2.4.5-win-x64.exe) |
-| Mac with Apple silicon | [Sysvia-2.4.5-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.5/Sysvia-2.4.5-mac-arm64.dmg) |
-| Mac with an Intel processor | [Sysvia-2.4.5-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.5/Sysvia-2.4.5-mac-x64.dmg) |
+| Windows x64 | [Sysvia-2.5.1-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.5.1/Sysvia-2.5.1-win-x64.exe) |
+| Mac with Apple silicon | [Sysvia-2.5.1-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.5.1/Sysvia-2.5.1-mac-arm64.dmg) |
+| Mac with an Intel processor | [Sysvia-2.5.1-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.5.1/Sysvia-2.5.1-mac-x64.dmg) |
 
 > [!IMPORTANT]
-> Update every computer you use together to 2.4.5, sign in to the same Sysvia account, then quit and reopen the app on each computer. Computers running versions earlier than 2.4.4 cannot connect.
+> Update every computer you use together to 2.5.1, sign in to the same Sysvia account, then quit and reopen the app on each computer. Computers running versions earlier than 2.4.4 cannot connect.
 
 **Linux (2.4.2).** Download the [64-bit AppImage](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.2/Sysvia-2.4.2-linux-x86_64.AppImage) or [Debian/Ubuntu package](https://github.com/DigitxlLink-LLC/sysvia-release/releases/download/v2.4.2/Sysvia-2.4.2-linux-amd64.deb). Make the AppImage executable before running it, or install the `.deb` with your package manager. Use these builds with compatible earlier versions. Native Wayland input support is still in development.
 
@@ -68,26 +68,31 @@ sha256sum ~/Downloads/Sysvia-*-linux-*
 
 </details>
 
-## New in 2.4.5
+## New in 2.5.1
 
 <p align="center">
-<img src="media/release-2.4.5-banner.jpg" alt="Sysvia 2.4.5. Mac shortcuts for remote control." width="100%">
+<img src="media/release-2.5.1-banner.jpg" alt="Sysvia 2.5.1. Sign-in and update fixes." width="100%">
 </p>
 
-**Better keyboard and mouse controls when you view another computer from a Mac.**
+**Sign-in and update fixes.**
 
-- **Control-click** sends a right-click while you view another computer's screen.
-- **Command shortcuts work on a remote Windows or Linux computer.** Use **Command+C** to copy and **Command+V** to paste. Pressing Command by itself still opens the Start menu on Windows.
+- **You stay signed in after an unexpected shutdown.** Sysvia keeps a backup of your saved sign-in and uses it if the original is damaged.
+- **Update errors are easier to understand.** One sentence says whether Sysvia couldn't check for updates, download the update, or install it.
 
-<img src="media/release-2.4.5-mac-remote-input.svg" alt="Control-click sends a right-click. Command acts as Control on remote Windows or Linux computers that support the new mapping." width="100%">
+**Also new since 2.4.5, in 2.5.0:**
 
-Command shortcuts need 2.4.5 on both computers. If the remote session uses the browser video fallback, use **Control** for Windows and Linux shortcuts.
+- **Reach your Windows PC after a restart.** Lock screen access and before sign-in access are in **Settings, General** on the PC. Both are off until you turn them on.
+- **Copy and paste text across a remote screen** between a Mac and a Windows PC, with clipboard sharing on and control allowed.
+- **Connections come back.** Remote screens and extended monitors try to reconnect after a drop.
+- **A first-run guide** and **Traditional Chinese**.
+
+<img src="media/release-2.5.0-windows-lock-screen.svg" alt="Windows settings for lock screen access and before sign-in access. Both are off by default." width="100%">
+
+[2.5.1 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.5.1) &middot; [2.5.0 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.5.0) &middot; [All releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases)
 
 **Try Sysvia free on Windows.** Sign up with your email to try all core features on two computers for seven days. No payment card is required. The trial starts when you sign in on your second computer or when the two computers first connect, whichever comes first. Trial connections are direct. Relay access is included with a license.
 
 <img src="media/release-2.4.4-windows-trial.svg" alt="The Sysvia trial countdown shows the time remaining in days or hours." width="100%">
-
-[2.4.5 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.5) &middot; [All releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases)
 
 ## See it in action
 
@@ -302,7 +307,7 @@ Clicking an alert brings Sysvia forward and opens the page it was about: Compute
 
 ## Updating
 
-**Moving to 2.4.5 from 2.0.0 or later.** Open **Updates** in **Settings** or download the installer above. Sign in to the same account on every computer and quit and reopen Sysvia after installing. Your folders and same-account pairings carry over. If you use a Linux computer in your setup, keep the computers it connects to on compatible versions until a newer Linux build is available.
+**Moving to 2.5.1 from 2.0.0 or later.** Open **Updates** in **Settings** or download the installer above. Sign in to the same account on every computer and quit and reopen Sysvia after installing. Your folders and same-account pairings carry over. If you use a Linux computer in your setup, keep the computers it connects to on compatible versions until a newer Linux build is available.
 
 **From 1.x.** Version 2.0 replaced the file sync engine (1.x used Syncthing), and 2.0 computers cannot sync with 1.x computers. So update all of them, then set them up again:
 
